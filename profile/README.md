@@ -20,11 +20,6 @@ revisão humana conforme o estágio de cada projeto.
 | Luigi's Mansion: Dark Moon | 🟢 Em testes |
 | Metroid: Samus Returns | 🟢 Em testes |
 | Monster Hunter Stories | 🟡 Em desenvolvimento |
-| Pokémon Moon | ⚪ Planejado |
-| Pokémon Ultra Sun | ⚪ Planejado |
-| Sonic Lost World | ⚪ Planejado |
-| Yo-kai Watch | ⚪ Planejado |
-| Zelda: A Link Between Worlds | ⚪ Planejado |
 
 ## 👥 Créditos
 
