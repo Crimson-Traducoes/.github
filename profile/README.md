@@ -23,7 +23,7 @@ revisão humana conforme o estágio de cada projeto.
 
 ## 👥 Créditos
 
-- Coordenação e testes: Arthur
+- Coordenação e testes: Tsukishiro
 - Tradução assistida por IA: ChatGPT
 - Produção: Crimson Traduções
 
